@@ -28,3 +28,43 @@
     font-size: 1vw;
 }
 
+.skills-container {
+    display: flex;
+}
+
+.skill-section {
+    flex: 1;
+    border: 0.15vw solid var(--secondary-underline);
+    border-radius: 1vw;
+    margin: 0.5vw;
+    display: inline-flex;
+    font-size: 1vw;
+    justify-content: center;
+}
+
+.skill-section i {
+    font-size: 1.5vw;
+}
+
+.skill-section p:not(.competency) {
+    margin: 0;
+    padding-right: 1vw;
+    padding-left: 0.2vw;
+}
+
+.competency {
+    font-size: 1.5vw;
+    margin: 0;
+}
+
+.good {
+    color: var(--main-underline);
+}
+
+.okay {
+    color: var(--yellow);
+}
+
+.worse {
+    color: var(--red);
+}

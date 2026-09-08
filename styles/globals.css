@@ -7,6 +7,9 @@
     --main-underline: #8DA101;
     --secondary-underline: #F57D26;
     --background-header: #FAE8E2;
+    --background-dim: #EFEBD4;
+    --yellow: #DFA000;
+    --red: #F85552;
 }
 
 /* Dark Mode Vars. */
@@ -18,6 +21,8 @@
     --secondary-underline: #E69875;
     --background-header: #4A444E;
     --background-dim: #232A2E;
+    --yellow: #DBBC7F;
+    --red: #E67E80;
   }
 }
 
