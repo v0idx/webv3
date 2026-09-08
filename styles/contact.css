@@ -1,0 +1,16 @@
+.contact-header {
+    font-size: 3vw;
+}
+
+.contact-text {
+    font-size: 1vw;
+}
+
+.main-header {
+    font-size: 4vw;
+    text-decoration: underline;
+    text-decoration-color: var(--main-underline);
+    text-decoration-thickness: 0.2vw;
+    margin-top: 1.5vw;
+    margin-bottom: 0;
+}

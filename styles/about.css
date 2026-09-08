@@ -1,0 +1,30 @@
+/* Specific Styling for the About page. */
+
+.profile-image {
+    border-radius: 50%;
+    width: 10vw;
+    height: 10vw;
+    padding-right: 2vw;
+    padding-left: 2vw;
+}
+
+.image-title-container {
+    display: inline-flex;
+    padding-bottom: 1vw;
+}
+
+.about-heading {
+    font-size: 2.5vw;
+    text-decoration: underline;
+    text-decoration-color: var(--main-underline);
+    text-decoration-thickness: 0.2vw;
+}
+
+.personal-about {
+    justify-content: center;
+}
+
+.about-text {
+    font-size: 1vw;
+}
+
