@@ -1,0 +1,66 @@
+.projects-container {
+    display: flex;
+    flex-direction: row;
+    margin-top: 3vw;
+}
+
+.projects-menu {
+    flex: 1;
+    border-radius: 3vw;
+    background-color: var(--background-dim);
+    max-width: 12vw;
+    margin-right: 2vw;
+    margin-left: 2vw;
+}
+
+.projects-menu ul {
+    background-color: var(--background-dim);
+    max-width: fit-content;
+    margin-left: 1.5vw;
+}
+
+.projects-menu li {
+    list-style-type: none;
+    text-align: left;
+    background-color: var(--background-dim);
+    font-size: 1vw;
+    padding-bottom: 0.5vw;
+    text-decoration-color: var(--secondary-underline);
+    text-decoration-thickness: 0.15vw;
+}
+
+.projects-menu li:not(.current):hover {
+    cursor: pointer;
+    color: var(--secondary-underline);
+}
+
+.projects-info-box {
+    flex: 2;
+    background-color: var(--background-2);
+    border-radius: 3vw;
+    margin-right: 2vw;
+}
+
+.projects-info-box * {
+    background-color: var(--background-2);
+}
+
+.projects-info-box i {
+    font-size: 2vw;
+}
+
+.projects-info-box a {
+    color: var(--text-foreground);
+    text-decoration: none;
+}
+
+.projects-info-box a:hover {
+    color: var(--secondary-underline);
+}
+
+#projects-about-header {
+    font-size: 4vw;
+    text-decoration: underline;
+    text-decoration-color: var(--main-underline);
+    text-decoration-thickness: 0.2vw;
+}

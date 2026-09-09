@@ -10,6 +10,7 @@
     --background-dim: #EFEBD4;
     --yellow: #DFA000;
     --red: #F85552;
+    --background-2: #F2EFDF;
 }
 
 /* Dark Mode Vars. */
@@ -23,6 +24,7 @@
     --background-dim: #232A2E;
     --yellow: #DBBC7F;
     --red: #E67E80;
+    --background-2: #374145;
   }
 }
 
