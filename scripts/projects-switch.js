@@ -1,13 +1,13 @@
 project_abouts = {
         "resting": "A Simple HTTP CLI client, much like cURL. Made as an exercise to better understand Rust requests.",
-        "json_format": "Command line utility to format ugly JSON, nicely.",
-        "byte_printer": "A package made to format byte strings nicely, in both decimal (GB) and binary (GiB).",
-        "code": "Python utility to serve code snippets in an attractive name",
-        "words": "Web app word-counter, made to fix the faulty implementation provided by my university.",
-        "webv2": "Previous website to this, created in React and NextJS to aide in learning the frameworks.",
-        "magpie": "Rudimentary web-server built in C++, more passion project than production software though the aim is to run this website on it in future!",
-        "webv3": "This current page, returning back to basics with a simple HTML, CSS, JS implementation with a focus on design.",
-        "mdparse": "Markdown parser, with a goal of building up into a bespoke static-site generator to be used for a personal blog site."    
+        "json_format": "Command line utility to format ugly JSON in a more pleasing manner. Made due to seeing some truly horrid JSON online.",
+        "byte_printer": "A package made to format byte strings nicely, in both decimal (GB) and binary (GiB). This project aimed to fix a problem I was having with existing solutions.",
+        "code": "Python utility to serve code snippets in an attractive name, created due to a classmate telling me it wasn't possible without using nginx.",
+        "words": "Web app word-counter, made to fix the faulty implementation provided by my university, using regex with some quality of life additions such as word limit checking.",
+        "webv2": "Previous website to this, created in React and NextJS to aide in learning the frameworks, though I quickly realised for a personal portfolio it was overkill, despite the ease-of-use offered by its modularity.",
+        "magpie": "Rudimentary web-server built in C++, more passion project than production software though the aim is to run this website on it in future! Big thanks to Beej's Guide to Network Programming, which helped hugely (Referenced within the source code!).",
+        "webv3": "This current page, returning back to basics with a simple HTML, CSS, JS implementation with a focus on design. After learning React, more rudimentary website creation was a much needed breath of fresh air.",
+        "mdparse": "Markdown parser, with a goal of building up into a bespoke static-site generator to be used for a personal blog site, though I've been sidetracked lately, the acts of tokenizing, linting, and parsing are very interesting to me."    
 }
 
 function reset_styling(el_list) {
