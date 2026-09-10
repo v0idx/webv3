@@ -7,8 +7,9 @@ project_abouts = {
         "webv2": "Previous website to this, created in React and NextJS to aide in learning the frameworks, though I quickly realised for a personal portfolio it was overkill, despite the ease-of-use offered by its modularity.",
         "magpie": "Rudimentary web-server built in C++, more passion project than production software though the aim is to run this website on it in future! Big thanks to Beej's Guide to Network Programming, which helped hugely (Referenced within the source code!).",
         "webv3": "This current page, returning back to basics with a simple HTML, CSS, JS implementation with a focus on design. After learning React, more rudimentary website creation was a much needed breath of fresh air.",
-        "mdparse": "Markdown parser, with a goal of building up into a bespoke static-site generator to be used for a personal blog site, though I've been sidetracked lately, the acts of tokenizing, linting, and parsing are very interesting to me."    
-}
+        "mdparse": "Markdown parser, with a goal of building up into a bespoke static-site generator to be used for a personal blog site, though I've been sidetracked lately, the acts of tokenizing, linting, and parsing are very interesting to me.",    
+        "links": "A simple linktree alternative, built in React and NextJS for ease of scaling and modification as required. Built due to the apparent inability of a free tier linktree to look nice."
+    }
 
 function reset_styling(el_list) {
     for (let i = 0; i < el_list.length; i++) {

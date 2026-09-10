@@ -29,12 +29,13 @@
 }
 
 * {
-    background-color: var(--background);
+    
     text-align: center;
     align-content: center;
 }
 
 body {
+    background-color: var(--background);
     color: var(--text-foreground);
     display: flex;
     flex-direction: column;
