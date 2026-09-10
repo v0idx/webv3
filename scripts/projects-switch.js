@@ -11,6 +11,8 @@ project_abouts = {
         "links": "A simple linktree alternative, built in React and NextJS for ease of scaling and modification as required. Built due to the apparent inability of a free tier linktree to look nice."
     }
 
+gh = "https://github.com/v0idx/"
+
 function reset_styling(el_list) {
     for (let i = 0; i < el_list.length; i++) {
         all_menu[i].classList.remove('current');
@@ -18,7 +20,18 @@ function reset_styling(el_list) {
     }
 }
 
+function update_link(slug) {
+    gh = "https://github.com/v0idx/";
+    if (slug == "magpie") {
+        slug += "-1"
+    }
+    new_link = gh + slug;
+
+    document.getElementById("gh-link").href = new_link;
+}
+
 window.addEventListener("load", (event) => {
+    console.log(gh);
     prev_page = document.referrer.split("/");
     
     all_menu = document.getElementsByClassName("menu-el");
@@ -32,10 +45,13 @@ window.addEventListener("load", (event) => {
         l_header = all_menu[0].innerText;
 
         about_header.innerText = l_header
-        about_text.innerText = project_abouts[l_header.toLowerCase().replace(" ", "_")];
-        
+        proj_slug = l_header.toLowerCase().replace(" ","_");
+        about_text.innerText = project_abouts[proj_slug];
+
         all_menu[0].classList.add('current');
         all_menu[0].style['text-decoration-color'] = 'var(--main-underline';
+
+        update_link(proj_slug);
     }
 });
 
@@ -48,13 +64,16 @@ function populate_about(element) {
     about_text = document.getElementById("projects-about-text");
 
     l_header = element.innerText;
-    l_about_text = project_abouts[l_header.toLowerCase().replace(" ","_")];
+    proj_slug = l_header.toLowerCase().replace(" ","_");
+    l_about_text = project_abouts[proj_slug];
 
     about_header.innerText = l_header;
     about_text.innerText = l_about_text;
 
     element.classList.add('current');
     element.style['text-decoration-color'] = 'var(--main-underline)';
+
+    update_link(proj_slug);
 }
 
 document.addEventListener("click", (event) => {
